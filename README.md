@@ -36,7 +36,7 @@ A lightweight task-management web app designed to help people organise daily wor
 |---|---|
 | **Technical communication** | Technical writing, tutorials, product explainers, user guides, documentation, editing, research synthesis |
 | **Web fundamentals** | HTML5, CSS3, vanilla JavaScript, responsive design, DOM interaction, browser `localStorage` |
-| **AI and automation** | ChatGPT, Make, Airtable, Google Forms, Gmail; workflow exploration and automation prototyping |
+| **AI and automation** | ChatGPT, Claude, n8n, Airtable, Make, Zapier, OpenAI API; workflow exploration and automation prototyping |
 | **Build and collaboration** | Git, GitHub, Google Antigravity, Vercel |
 
 I describe these as practical working skills and areas of active development—not a claim to be an expert in every tool listed.
