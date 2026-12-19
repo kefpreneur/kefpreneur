@@ -67,4 +67,4 @@ I bring a communicator's mindset, a curiosity about how technology works, and a 
 
 ---
 
-*Where data meets ingenuity.*
+~ kefpreneur
