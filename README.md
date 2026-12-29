@@ -16,6 +16,6 @@ I make complex technology easier to understand—and easier to use.
 `HTML` · `CSS` · `JavaScript` · `Git` · `GitHub` · `ChatGPT` · `Claude` · `Make` · `n8n` · `Airtable` · `Zapier` · `Vercel` · `Google Antigravity`
 
 ### Connect
-[Website](https://kefpreneur.com/) · [Medium](https://marcellinusprevailer.com/)
+[Website](https://kefpreneur.com/) · [Blog](https://marcellinusprevailer.com/)
 
 **Open to:** Technical Writing · Product Education · AI/SaaS Collaborations
